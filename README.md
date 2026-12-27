@@ -1,5 +1,9 @@
 # dsh-biz-intel
 
+[![npm version](https://img.shields.io/npm/v/dsh-biz-intel?style=flat-square&labelColor=2B3245&color=CB3837)](https://www.npmjs.com/package/dsh-biz-intel)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
+[![dshfind downloads](https://dshfind.com/api/badge/PerryLink/dsh-biz-intel?metric=downloads)](https://dshfind.com/plugins/PerryLink/dsh-biz-intel?ref=badge)
+
 简体中文 | [English](README-en.md)
 
 **面向 DeepSeek Harness 的企业工商、风险与股权穿透查询插件：内置本地 TTL 缓存、日预算硬熔断护栏与 `dsh-keyseam` 凭据句柄隔离，专为投研、法务与招投标尽调打造，杜绝积分黑洞。**
@@ -33,6 +37,11 @@ dsh --profile <name> --dump-config | Select-String 'perrylink-biz-intel'
 > 先检查当前工商查询的日预算余额和本地缓存状态，再查询目标供应商的工商画像、高危司法风险与三层股权穿透图。
 
 卸载请执行 `dsh plugin --profile <name> remove dsh-biz-intel`。
+
+
+### 从 DSH Desktop 市场安装
+
+所有 PerryLink 插件均可在 DSH Desktop 内置市场中浏览：**市场 → 来源 → 添加来源 → 粘贴** `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` **→ 选中**。安装仍需通过市场的 npm 身份校验与你的确认。
 
 ## 核心能力
 
@@ -75,7 +84,7 @@ dsh --profile <name> --dump-config | Select-String 'perrylink-biz-intel'
 
 - **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
 - **Node.js**：`>=24.9.0 <25`
-- **Peer Dependencies**：`@deepseek-ai/dsh-tools >=0.4.0-rc.1 <0.5.0-0`、`cordis ^4.0.0`
+- **Peer Dependencies**：`@deepseek-ai/dsh-tools >=0.4.0-rc.1 <0.5.0-0`、`@deepseek-ai/cordis >=4.0.5 <5.0.0`
 
 ## FAQ
 
