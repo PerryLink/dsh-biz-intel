@@ -1,6 +1,6 @@
 {
   "name": "dsh-biz-intel",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Thin 5-tool enterprise intelligence facade (Qichacha/Tianyancha/Qixinbao) with 4-tier query packs, local TTL cache, daily credit budget circuit breaker, and proxy 100002 guard for DeepSeek Harness.",
   "type": "module",
   "main": "./lib/plugin/index.js",
@@ -77,5 +77,13 @@
     "@types/node": "^24.0.0",
     "typescript": "7.0.2"
   },
-  "author": "PerryLink"
+  "author": "PerryLink",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PerryLink/dsh-biz-intel.git"
+  },
+  "homepage": "https://github.com/PerryLink/dsh-biz-intel#readme",
+  "bugs": {
+    "url": "https://github.com/PerryLink/dsh-biz-intel/issues"
+  }
 }
