@@ -9,7 +9,7 @@
 **面向 DeepSeek Harness 的企业工商、风险与股权穿透查询插件：内置本地 TTL 缓存、日预算硬熔断护栏与 `dsh-keyseam` 凭据句柄隔离，专为投研、法务与招投标尽调打造，杜绝积分黑洞。**
 
 <!-- automd:compat -->
-DSH `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25 || >=26.13.1` · Apache-2.0 · Zero native deps
+DSH `>=0.4.0-rc.1 <0.5.0-0`（已适配 `0.4.1-alpha.1` PTC 默认模式） · Node `^24.22.3 || >=26.13.1` · Apache-2.0 · Zero native deps
 <!-- /automd:compat -->
 
 > **双轴隐私边界**：轴1 执行隔离：`Controlled Local Cache + Keyseam Ref`（默认优先命中本地 TTL 缓存，涉及外部工商数据源时经 `dsh-keyseam` 句柄鉴权且受日预算熔断）；轴2 端到端数据边界：`Egress: Unknown (Host-Managed)`（企业画像、风险条目与股权穿透结果会进入宿主 LLM 上下文，取决于宿主机模型端点）。
@@ -82,8 +82,8 @@ dsh --profile <name> --dump-config | Select-String 'perrylink-biz-intel'
 
 ## 兼容性
 
-- **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
-- **Node.js**：`>=24.9.0 <25 || >=26.13.1`
+- **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`（已适配 `0.4.1-alpha.1` PTC 默认模式）
+- **Node.js**：`^24.22.3 || >=26.13.1`
 - **Peer Dependencies**：`@deepseek-ai/dsh-tools >=0.4.0-rc.1 <0.5.0-0`、`@deepseek-ai/cordis >=4.0.5 <5.0.0`
 
 ## FAQ
