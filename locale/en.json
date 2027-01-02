@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Enterprise Registry, Risk & Equity Intel",
+    "description": "Enterprise due-diligence facade (Qichacha/Tianyancha/Qixinbao) with local TTL cache, daily credit budget circuit breaker, equity penetration tracing, and dsh-keyseam isolation.",
+    "detail": "docs/MARKET-en.md"
+  }
+}

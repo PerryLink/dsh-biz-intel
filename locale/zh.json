@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "企业工商、风险与股权穿透查询",
+    "description": "面向投研、法务与招投标尽调的企业画像、风险核查与多级股权穿透插件，内置本地 TTL 缓存、日预算硬熔断与 dsh-keyseam 凭据隔离。",
+    "detail": "docs/MARKET-zh.md"
+  }
+}
