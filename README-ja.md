@@ -4,7 +4,7 @@
 
 **DSH 0.4.x 向けの企業登記・リスク審査・多層持株トレースプラグイン（ローカル TTL キャッシュ＆日次予算ガード付き）**
 
-DSH 0.4.x · v0.1.2 · Controlled Local Cache + Keyseam Ref · ゼロ設定
+DSH 0.4.x · v0.1.3 · Controlled Local Cache + Keyseam Ref · ゼロ設定
 
 [简体中文](README.md) · [English](README-en.md) · [繁體中文](README-zh-TW.md) · **日本語** · [한국어](README-ko.md) · [हिन्दी](README-hi.md) · [Español](README-es.md) · [Português](README-pt.md) · [Français](README-fr.md) · [Deutsch](README-de.md) · [Русский](README-ru.md)
 

@@ -4,7 +4,7 @@
 
 **面向 DSH 0.4.x 的企業工商、風險與多級股權穿透查詢外掛**
 
-DSH 0.4.x · v0.1.2 · Controlled Local Cache + Keyseam Ref · 零配置
+DSH 0.4.x · v0.1.3 · Controlled Local Cache + Keyseam Ref · 零配置
 
 [简体中文](README.md) · [English](README-en.md) · **繁體中文** · [日本語](README-ja.md) · [한국어](README-ko.md) · [हिन्दी](README-hi.md) · [Español](README-es.md) · [Português](README-pt.md) · [Français](README-fr.md) · [Deutsch](README-de.md) · [Русский](README-ru.md)
 

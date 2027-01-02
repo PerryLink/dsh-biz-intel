@@ -4,7 +4,7 @@
 
 **Проверка компаний, рисков и многоуровневой структуры владения с локальным TTL-кэшем и лимитом бюджета для DSH 0.4.x**
 
-DSH 0.4.x · v0.1.2 · Controlled Local Cache + Keyseam Ref · Без настройки
+DSH 0.4.x · v0.1.3 · Controlled Local Cache + Keyseam Ref · Без настройки
 
 [简体中文](README.md) · [English](README-en.md) · [繁體中文](README-zh-TW.md) · [日本語](README-ja.md) · [한국어](README-ko.md) · [हिन्दी](README-hi.md) · [Español](README-es.md) · [Português](README-pt.md) · [Français](README-fr.md) · [Deutsch](README-de.md) · **Русский**
 
